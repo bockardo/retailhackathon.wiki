@@ -1,4 +1,4 @@
-Вітаємо Вас на ###retailhackathon!!
+Вітаємо Вас на **retailhackathon** !!
 Для початку створюємо проект, втановлюємо `python 3.6.2` і такі бібліотеки:
 * pyTelegramBotAPI
 * git+https://github.com/datawizio/pythonAPI.git
