@@ -1,0 +1,9 @@
+Вітаємо Вас на ### retailhackathon!!
+Для початку створюємо проект, втановлюємо `python 3.6.2` і такі бібліотеки:
+* pyTelegramBotAPI
+* git+https://github.com/datawizio/pythonAPI.git
+
+Команда для встановлення `pip3.6 install <package_name>`.
+Також для удобного написання коду на Python можете використовувати **jupyter** (встановлюється так само як попередні пакети).
+
+
