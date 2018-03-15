@@ -100,7 +100,7 @@ git+https://github.com/datawizio/pythonAPI.git
 ```
 worker: python bot.py
 ```
-Добавляємо файл `runtime.txt`, для чистоти:
+Добавляємо файл `.gitignore`, для чистоти:
 ```
 *.ipynb
 .idea/
