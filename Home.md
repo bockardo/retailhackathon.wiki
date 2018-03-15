@@ -100,6 +100,14 @@ git+https://github.com/datawizio/pythonAPI.git
 ```
 worker: python bot.py
 ```
+Добавляємо файл `runtime.txt`, для чистоти:
+```
+*.ipynb
+.idea/
+.ipynb_checkpoints/
+__pycache__/
+```
+
 Виконуємо пару команд для опублікування проекту на Heroku.
 ```
 # логінемся в heroku
