@@ -7,7 +7,7 @@
 Команда для встановлення `pip3.6 install <package_name>`.
 Також для зручного написання коду на Python можете використовувати `jupyter` (встановлюється так само як попередні пакети).
 
-Посилання на бібліотеку для роботи з Telegram API [pyTelegramBotAPI](https://github.com/eternnoir/pyTelegramBotAPI).
+Посилання на бібліотеку для роботи з Telegram API - [pyTelegramBotAPI](https://github.com/eternnoir/pyTelegramBotAPI).
 
 Створюємо нового бота за допомогою [BotFather](https://telegram.me/BotFather).
 
