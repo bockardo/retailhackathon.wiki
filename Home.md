@@ -9,4 +9,4 @@
 
 Посилання на бібліотеку для роботи з Telegram API [pyTelegramBotAPI](https://github.com/eternnoir/pyTelegramBotAPI).
 
-
+Створюємо нового бота з допомогою [BotFather](https://telegram.me/BotFather).
