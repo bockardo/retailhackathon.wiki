@@ -1,11 +1,11 @@
 Вітаємо Вас на **retailhackathon** !!
 
-Для початку створюємо проект, встановлюємо `python 3.6.2` і такі бібліотеки:
+Для початку створюємо проект, встановлюємо `python 3.6.2` і наступні бібліотеки:
 * pyTelegramBotAPI
 * git+https://github.com/datawizio/pythonAPI.git
 
 Команда для встановлення `pip3.6 install <package_name>`.
-Також для зручного написання коду на Python можете використовувати `jupyter` (встановлюється так само як попередні пакети).
+Також, для зручного написання коду на Python, можете використовувати `jupyter` (встановлюється так само як попередні пакети).
 
 Посилання на бібліотеку для роботи з Telegram API - [pyTelegramBotAPI](https://github.com/eternnoir/pyTelegramBotAPI).
 
@@ -28,7 +28,7 @@ def echo_all(message):
 bot.polling()
 ```
 
-Після доробки код буде виглядати так:
+Після доробки код буде виглядати наступним чином:
 ```
 import telebot
 from telebot import types
@@ -86,21 +86,21 @@ bot.polling()
 
 Встановлюємо [Heroku СLI](https://devcenter.heroku.com/articles/heroku-cli).
 
-Добавляємо файл `runtime.txt`, який буде вказувати яку версію python ми використовуємо:
+Додаємо файл `runtime.txt`, який буде вказувати, яку версію python ми використовуємо:
 ```
 python-3.6.2
 ```
 
-Добавляємо файл `requirements.txt`, в якому зберігаються список потрібних бібліотек:
+Додаємо файл `requirements.txt`, в якому зберігається список потрібних бібліотек:
 ```
 pyTelegramBotAPI
 git+https://github.com/datawizio/pythonAPI.git
 ```
-Добавляємо файл `Procfile`, в якому вказуємо команду для запуску:
+Додаємо файл `Procfile`, в якому вказуємо команду для запуску:
 ```
 worker: python bot.py
 ```
-Добавляємо файл `.gitignore`, для чистоти:
+Додаємо файл `.gitignore` для чистоти:
 ```
 *.ipynb
 .idea/
@@ -113,22 +113,22 @@ __pycache__/
 # логінемся в heroku
 heroku login
 
-#створюємо проект
+# створюємо проект
 heroku create <name project> 
 
-#ініціалізуєм папку
+# ініціалізуєм папку
 git init
 
-#підключаєм до репозиторію
+# підключаєм до репозиторію
 heroku git:remote -a <name project>
 
-#добавляємо файли до проекту
+# добавляємо файли до проекту
 git add .
 
-#комітимо
+# комітимо
 git commit -am "make it better"
 
-#пушимо на heroku
+# пушимо на heroku
 git push heroku master
 
 #стартуємо воркер
